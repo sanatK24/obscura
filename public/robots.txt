@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanatk24.github.io/obscura/sitemap.xml
