@@ -1,5 +1,7 @@
 # OBSCURA
 
+![OBSCURA — Instruments for Unnamed Phenomena](./public/og-image.png)
+
 > *"We build instruments for phenomena that have not yet learned their names."*
 
 **OBSCURA** is an experimental digital installation and fictional studio website investigating the relationship between **LIGHT / MATTER / SOUND / COMPUTATION**. Built on the principle that **everything is typography**, the experience replaces conventional UI chrome, cards, and stock imagery with a continuous typographic world where words act as architecture, imagery, navigation, and 3D space.
